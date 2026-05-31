@@ -1,0 +1,13 @@
+{
+  "WebhookURL": "https://discord.com/api/webhooks/1506284664413880352/1JURzWlrvEhWtpttDNi42C3lxEb7RXWocqbYGd-tAwlkWdNR7JK2UHmuqc8zFdsDUMYz",
+  "PingRoleID": "1506283995829108826",
+  "EmbedFooter": {
+    "text": "Updates Tracker",
+    "icon_url": "https://cdn.discordapp.com/attachments/1506283995829108826/1506284664413880352/roblox.png"
+  },
+  "EmbedDescriptions": {
+    "PreUpdate": "An unpublished Roblox version has been detected on the `LIVE` channel!\nThis means the update is **NOT** released yet, but will be within ~24 hours.",
+    "Update": "A new Roblox version has been detected on the `LIVE` channel!\nThis means the update **IS** released! Most externals / executors will be down temporarily.*",
+    "Revert": "Roblox has reverted to a previous version on the `LIVE` channel!\nThis means that some exploits or externals **MAY** be down temporarily."
+  }
+}
